@@ -18,7 +18,7 @@ Added Overlays in 3d viewer to be able to view a specific range.
 
 ## Dependancies:
 
-	* nuke<version> NDK (DDImage)
+* nuke<version> NDK (DDImage)
 
 ## Install:
 
